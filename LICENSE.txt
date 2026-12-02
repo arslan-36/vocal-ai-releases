@@ -1,0 +1,13 @@
+VOCAL AI SOURCE-AVAILABLE LICENSE
+
+Copyright (c) 2026 Arslan. All rights reserved.
+
+Permission is granted to download and use the published Vocal AI application
+free of charge for personal, non-commercial use.
+
+Without prior written permission, you may not sell, sublicense, redistribute,
+repackage, mirror, modify for resale, remove attribution, or use the Vocal AI
+name, logo, or release files to provide a competing commercial service.
+
+The application is provided "as is", without warranty. This license does not
+grant rights to the private source repository or to future paid features.
